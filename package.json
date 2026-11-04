@@ -1,0 +1,10 @@
+{
+  "name": "armour-ride-post-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Armour-Ride Post Studio: on-brand social posts with AI captions",
+  "engines": {
+    "node": ">=18"
+  }
+}
