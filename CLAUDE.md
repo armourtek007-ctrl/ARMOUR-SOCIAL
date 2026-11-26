@@ -70,7 +70,7 @@ Colours (use these exact values):
 
 Type: brand headings are Vitesse and body is Avenir Next (licensed, not web fonts). In the app the stand-ins are Anton (big words), Zilla Slab (headlines) and Nunito Sans (body), loaded from Google Fonts.
 
-Avoid hot pink and mixing several colour systems in one feed. Dean disliked an orange overlay on photos in Race Day; it uses a black overlay now.
+Taglines and end cards use Unbounded ExtraBold, uppercase (chosen by Dean, Nov 2026, over Zilla Slab). Avoid hot pink and mixing several colour systems in one feed. Dean disliked an orange overlay on photos in Race Day; it uses a black overlay now.
 
 ### The six styles (drawn on canvas in `public/index.html`, object `DRAW`)
 
@@ -93,6 +93,7 @@ Feed 4:5 (1080×1350), Story/Reel/TikTok 9:16 (1080×1920, keep text clear of th
 - Never claim self-healing or a 5–12 year warranty for the Shockwave kit.
 - Only state facts from Dean's note, the product or what is visible in the photos. Never invent prices, specs, warranties, stats, models or people.
 - Plain, confident language. No hype words.
+- Kits are sold and delivered nationwide (South Africa). Don't present Armour-Ride as Cape Town-only; mention the Cape Town workshop only where it's relevant (installs, the location itself).
 - Keywords: one primary keyword in the first line of every caption, as a plain answer to a question a buyer would ask (for Google and AI search).
 - Hashtag limits: Instagram 3–5 (hard cap 5), TikTok 3–5, Facebook 0–2, LinkedIn about 3. Always include #ArmourRide.
 - LinkedIn captions are written for bike shops, installers and brand partners, not riders.
